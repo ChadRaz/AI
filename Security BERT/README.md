@@ -2,6 +2,6 @@ Security Bert is an AI model distilled from Google's Bert. It is created to clas
 
 The research paper submitted to the review committee is [HERE](https://github.com/ChadRaz/AI/blob/main/Security%20BERT/SecurityBERTResearchPaper.pdf)
 
-The presentation presented to the review committee is [HERE](https://github.com/ChadRaz/AI/blob/main/SecurityBERT/SecurityBERTPresentation.pdf)
+The presentation presented to the review committee is [HERE](https://github.com/ChadRaz/AI/blob/main/Security%20BERT/SecurityBERTPresentation.pdf)
 
-The code for the model is [HERE](https://github.com/ChadRaz/AI/blob/main/SecurityBERT/Security_BERT.ipynb)
+The code for the model is [HERE](https://github.com/ChadRaz/AI/blob/main/Security%20BERT/Security_BERT.ipynb)
